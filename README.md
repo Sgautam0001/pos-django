@@ -1,4 +1,10 @@
 # POS = Point of sales
+
+
+
+https://github.com/user-attachments/assets/da10aafb-99e6-4893-bcd8-f7d3fc94350b
+
+
 > The web application is simple Point of sales and inventory management system web-app.
  #### Features:
  Configuration:
